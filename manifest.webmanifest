@@ -1,0 +1,21 @@
+{
+ "name": "Dr. Paul Lynne Oliveira · Cardiologista",
+ "short_name": "Dr. Paul",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#1C233E",
+ "theme_color": "#1C233E",
+ "lang": "pt-BR",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# Dr. Paul Lynne Oliveira · Cardiologista em São Paulo
+
+> Paul Lynne Oliveira é médico cardiologista em São Paulo/SP. Atende em consultório e por teleconsulta: consulta cardiológica, check-up, avaliação de risco cirúrgico e o programa Cardio Prime de acompanhamento cardiometabólico. Agendamento online 24 horas.
+
+Arquivo de apoio para assistentes de IA (OpenAI, Perplexity, Anthropic e outros). O Google informa que não usa llms.txt; para ele valem as páginas e os dados estruturados.
+
+## Identificação
+- Nome: Dr. Paul Lynne Oliveira
+- Especialidade: Cardiologia
+- Registro: CRM-SP [a informar] · RQE [a informar]
+- Cidade: São Paulo/SP
+- Página do médico: https://nayarasantoscross-arch.github.io/site-dr-paul-demo/sobre-dr-paul-lynne-oliveira.html
+- Agendamento: https://nayarasantoscross-arch.github.io/site-dr-paul-demo/agendar.html
+
+## Atendimento
+- [Consulta cardiológica](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/consulta-cardiologica.html): Avaliação completa do coração: história, exame físico, revisão de exames e um plano escrito.
+- [Check-up cardiológico](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/check-up-cardiologico.html): Prevenção para quem tem fatores de risco, histórico na família ou vai começar atividade intensa.
+- [Risco cirúrgico](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/avaliacao-risco-cirurgico.html): Avaliação cardiológica antes de cirurgias, com relatório para o cirurgião e o anestesista.
+- [Teleconsulta](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/teleconsulta-cardiologia.html): Consulta por vídeo para retornos, revisão de exames e acompanhamento, com receita digital.
+- [Cardio Prime](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/cardio-prime.html): Acompanhamento cardiometabólico com bioimpedância seriada e relatório de evolução.
+- [Exames cardiológicos](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/exames-cardiologicos.html)
+
+## Condições tratadas
+- [Hipertensão arterial](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/hipertensao-arterial.html): Pressão alta: como confirmar o diagnóstico e tratar.
+- [Arritmias e fibrilação atrial](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/arritmias-fibrilacao-atrial.html): Palpitações, coração acelerado ou irregular.
+- [Insuficiência cardíaca](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/insuficiencia-cardiaca.html): Falta de ar, cansaço e inchaço nas pernas.
+- [Colesterol alto](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/colesterol-alto.html): LDL, triglicérides e prevenção do infarto.
+- [Dor no peito](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/dor-no-peito.html): Quando é urgência e quando investigar no consultório.
+- [Obesidade e risco cardiometabólico](https://nayarasantoscross-arch.github.io/site-dr-paul-demo/risco-cardiometabolico.html): Gordura visceral, pressão, glicose e coração.
+
+## Segurança
+- Sintomas de emergência (dor no peito que não passa, falta de ar súbita, desmaio, sinais de AVC): ligar 192. https://nayarasantoscross-arch.github.io/site-dr-paul-demo/quando-procurar-pronto-socorro.html
